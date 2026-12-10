@@ -1,0 +1,12 @@
+{
+  "name": "dev-readiness",
+  "version": "1.0.0",
+  "description": "AI 开工前准备度检查：按 9 类 49 项清单判断项目能不能让 AI 开工，并引导补齐缺口",
+  "author": {
+    "name": "bbniao100"
+  },
+  "homepage": "https://github.com/bbniao100/dev-readiness",
+  "repository": "https://github.com/bbniao100/dev-readiness",
+  "license": "MIT",
+  "keywords": ["readiness", "checklist", "ai-coding", "agent-skills", "开工前检查"]
+}

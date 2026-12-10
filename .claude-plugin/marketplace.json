@@ -1,0 +1,14 @@
+{
+  "name": "dev-readiness",
+  "owner": {
+    "name": "bbniao100"
+  },
+  "plugins": [
+    {
+      "name": "dev-readiness",
+      "source": "./",
+      "description": "AI 开工前准备度检查：按 9 类 49 项清单判断项目能不能让 AI 开工，并引导补齐缺口",
+      "version": "1.0.0"
+    }
+  ]
+}
